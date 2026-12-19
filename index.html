@@ -156,7 +156,7 @@ body.opened #hero .txt>:nth-child(2){transition-delay:.2s}body.opened #hero .txt
 .pic.kal{background:radial-gradient(circle,#fffaf2,#f8e6d4);display:grid;place-items:center}
 .pic.kal img{width:62%;height:auto;object-fit:contain}
 .pic.bq{background:radial-gradient(circle,#fffaf7,#f8e8ea);display:grid;place-items:center}
-.pic.bq svg{width:86%}
+.pic.bq svg{width:94%}
 .ev h3{margin:20px 0 0;font:500 34px/1.1 var(--serif);color:var(--ink)}
 .ev .time{margin-top:8px;font:400 14px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
 .ev p{margin:12px auto 0;max-width:24em;color:var(--soft);font-size:18px}
@@ -271,6 +271,16 @@ const ART = {
     bloom(200, 46, 46, 'pBlush', 8) + bloom(130, 62, 32, 'pPeach', 7, 20) + bloom(270, 62, 32, 'pLav', 7) + bloom(75, 94, 24, 'pCream', 6) + bloom(325, 94, 24, 'pBlush', 6) +
     bud(45, 110, 8, 'pPeach') + bud(355, 110, 8, 'pLav'),
   sprig: stem('M20 30H280') + leaf(70, 30, 34, -30) + leaf(110, 30, 30, 25) + leaf(190, 30, 30, 155) + leaf(230, 30, 34, 210) + bloom(150, 30, 20, 'pBlush', 7) + bud(40, 30, 6, 'pPeach') + bud(260, 30, 6, 'pLav'),
+  honour: `<g filter="url(#wc)">` +
+    `<ellipse cx="100" cy="150" rx="86" ry="26" fill="#e7c98f"/><ellipse cx="100" cy="146" rx="80" ry="22" fill="#f3dfb4"/><ellipse cx="100" cy="146" rx="66" ry="16" fill="none" stroke="#d6b26f" stroke-width="2"/>` +
+    `<rect x="44" y="104" width="64" height="40" rx="8" fill="url(#pBlush)"/><rect x="44" y="114" width="64" height="5" fill="#e3b86e" opacity=".8"/><rect x="44" y="130" width="64" height="5" fill="#e3b86e" opacity=".8"/>` +
+    `<rect x="50" y="94" width="52" height="16" rx="6" fill="url(#pPeach)"/><rect x="50" y="100" width="52" height="3" fill="#e3b86e" opacity=".8"/>` +
+    `<rect x="112" y="98" width="40" height="40" rx="5" fill="url(#pLav)"/><rect x="129" y="98" width="6" height="40" fill="#f6d9a8"/><rect x="112" y="115" width="40" height="6" fill="#f6d9a8"/>` +
+    `<path d="M132 98c-10-14-22-6-12 0M132 98c10-14 22-6 12 0" fill="none" stroke="#e9b66a" stroke-width="3" stroke-linecap="round"/>` +
+    `<ellipse cx="156" cy="136" rx="14" ry="16" fill="#b98a5c"/><path d="M144 132q12 6 24 0" stroke="#d4545c" stroke-width="2.5" fill="none"/><path d="M150 121q6-8 12 0" fill="#86a283"/>` +
+    `<ellipse cx="34" cy="140" rx="12" ry="6" fill="#d6b26f"/><ellipse cx="34" cy="137" rx="9" ry="4" fill="#d9534f"/>` +
+    `<path d="M60 150q12 10 24 0z" fill="#d6a056"/><ellipse cx="72" cy="140" rx="4" ry="9" fill="#f8b33c"/><ellipse cx="72" cy="142" rx="2" ry="4" fill="#fff1c2"/>` +
+    `</g>` + bloom(28, 116, 13, 'pPeach', 7) + bloom(172, 108, 11, 'pBlush', 6) + bloom(100, 168, 10, 'pCream', 6) + leaf(150, 160, 22, 20) + leaf(40, 160, 22, 160),
   bouquet: stem('M100 190C100 150 90 120 70 90M100 190C102 150 110 110 130 85M100 190V80') + leaf(80, 130, 40, -120) + leaf(120, 125, 40, -60) +
     bloom(70, 80, 30, 'pPeach', 7) + bloom(132, 78, 28, 'pLav', 7) + bloom(100, 60, 34, 'pBlush', 8) + bud(60, 115, 9, 'pCream') + bud(142, 112, 9, 'pBlush')
 };
@@ -287,7 +297,7 @@ const DAYS = [
     {t: 'Vachna', time: '9:30 AM onwards', v: 'ram', img: 'kalash.webp', cls: 'kal', s: '20270221T040000Z', e: '20270221T060000Z', d: 'We begin the celebrations with prayers and blessings from our elders.'}]},
   {dn: 'Monday', dd: '22 February 2027', items: [
     {t: 'Maala', time: '10:00 AM onwards', v: 'bad', img: 'mameru.webp', s: '20270222T043000Z', e: '20270222T073000Z', d: 'A morning of garlands, rituals and family coming together.'},
-    {t: 'Dahyu', time: '1:00 PM onwards', v: 'bad', bq: 1, s: '20270222T073000Z', e: '20270222T093000Z', d: 'An afternoon ceremony with the family, followed by lunch together.'}]},
+    {t: 'Dahyu', time: '1:00 PM onwards', v: 'bad', bq: 'honour', s: '20270222T073000Z', e: '20270222T093000Z', d: 'An afternoon where we honour our sister and brother-in-law with gifts and blessings, followed by lunch together.'}]},
   {dn: 'Tuesday', dd: '23 February 2027', items: [
     {t: 'Wedding', time: 'Muhurat 12:39 PM', v: 'man', img: 'mandap.webp', s: '20270223T070900Z', e: '20270223T100900Z', d: 'Akshay and Drashti take their pheras and begin their life together. Do come and shower them with your blessings.'}]}
 ];
@@ -295,7 +305,7 @@ const cal = ev => 'https://calendar.google.com/calendar/render?action=TEMPLATE&t
 document.getElementById('evlist').innerHTML = DAYS.map(g =>
   `<div class="day rv"><div class="dn">${g.dn}</div><div class="dd">${g.dd}</div></div><div class="evs${g.items.length === 1 ? ' one' : ''}">` +
   g.items.map(ev => `<article class="ev rv">
-    ${ev.bq ? `<div class="pic bq"><svg data-fl="bouquet" viewBox="0 0 200 200" aria-hidden="true"></svg></div>` : `<div class="pic${ev.cls ? ' ' + ev.cls : ''}"><img src="img/${ev.img}" alt="Illustration for ${ev.t}" loading="lazy"></div>`}
+    ${ev.bq ? `<div class="pic bq"><svg data-fl="${ev.bq === 1 ? 'bouquet' : ev.bq}" viewBox="${ev.bq === 'honour' ? '18 80 166 106' : '0 0 200 200'}" aria-hidden="true"></svg></div>` : `<div class="pic${ev.cls ? ' ' + ev.cls : ''}"><img src="img/${ev.img}" alt="Illustration for ${ev.t}" loading="lazy"></div>`}
     <h3>${ev.t}</h3><div class="time">${ev.time}</div><p>${ev.d}</p>
     <div class="venue"><b>${ADDR[ev.v].n}</b><address>${ADDR[ev.v].a}</address></div>
     <div class="btns"><a class="btn fill" href="${ADDR[ev.v].m}" target="_blank" rel="noopener">Directions</a><a class="btn" href="${cal(ev)}" target="_blank" rel="noopener">Add to calendar</a></div>
