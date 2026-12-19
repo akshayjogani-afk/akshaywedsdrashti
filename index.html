@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Parisienne&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Parisienne&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
 <style>
 /* Pastel floral: cream, blush, peach, lavender, sage. One palette in every theme. */
 :root{color-scheme:light;--cream:#fffaf5;--blush:#fbeae6;--peach:#fde9dc;--lav:#efe8f6;--sage:#7f9c80;--sage2:#a9bf9f;--rose:#c9787f;--gold:#c2a46d;--ink:#4b4440;--soft:#857a74;--serif:'Cormorant Infant',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--script:'Parisienne',cursive}
@@ -83,8 +83,10 @@ h2{font:500 clamp(34px,6vw,50px)/1.1 var(--serif);margin:0;color:var(--ink)}
 #hero .txt{position:relative;z-index:2;max-width:640px}
 #hero .txt>*{opacity:0;transform:translateY(18px);transition:opacity 1.3s ease,transform 1.3s ease}
 body.opened #hero .txt>*{opacity:1;transform:none}
-body.opened #hero .txt>:nth-child(2){transition-delay:.3s}body.opened #hero .txt>:nth-child(3){transition-delay:.6s}body.opened #hero .txt>:nth-child(4){transition-delay:.9s}body.opened #hero .txt>:nth-child(5){transition-delay:1.2s}
+body.opened #hero .txt>:nth-child(2){transition-delay:.2s}body.opened #hero .txt>:nth-child(3){transition-delay:.4s}body.opened #hero .txt>:nth-child(4){transition-delay:.7s}body.opened #hero .txt>:nth-child(5){transition-delay:1s}body.opened #hero .txt>:nth-child(6){transition-delay:1.3s}
 .sw{width:26px;margin:14px auto 0;display:block}
+.mantra{font:400 clamp(20px,3.6vw,26px)/1.4 'Tiro Devanagari Sanskrit',serif;color:var(--sage)}
+.mantra.sub{font-size:clamp(16px,2.8vw,20px);color:var(--soft);margin-top:2px}
 #hero h1{margin:18px 0 0;font:400 clamp(66px,15vw,128px)/1 var(--script);color:var(--rose)}
 #hero h1 span{display:block;font:italic 400 .24em/1 var(--serif);color:var(--sage);margin:.15em 0 .25em}
 #hero .when{margin-top:20px;font:400 14px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--ink)}
@@ -100,7 +102,8 @@ body.opened #hero .txt>:nth-child(2){transition-delay:.3s}body.opened #hero .txt
   <svg class="fl bl" data-fl="small" viewBox="0 0 400 300" aria-hidden="true"></svg>
   <svg class="fl br" data-fl="small" viewBox="0 0 400 300" aria-hidden="true"></svg>
   <div class="txt">
-    <div class="kicker">Namo Arihantanam</div>
+    <div class="mantra">शान्तिनाथाय नमः</div>
+    <div class="mantra sub">नमामि नित्यं गुरु रामचन्द्रं।</div>
     <svg class="sw" viewBox="0 0 60 60" aria-hidden="true"><g stroke="#c9787f" stroke-width="5" stroke-linecap="round" fill="none"><path d="M30 8V52M8 30H52M30 8H48M52 30V48M30 52H12M8 30V12"/></g><g fill="#c9787f"><circle cx="19" cy="19" r="3.5"/><circle cx="41" cy="19" r="3.5"/><circle cx="19" cy="41" r="3.5"/><circle cx="41" cy="41" r="3.5"/></g></svg>
     <h1>Akshay<span>weds</span>Drashti</h1>
     <div class="when">21 · 22 · 23 February 2027 · Mumbai</div>
