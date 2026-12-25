@@ -158,7 +158,7 @@ body.opened #hero .txt>:nth-child(2){transition-delay:.2s}body.opened #hero .txt
 .pic.bq{background:radial-gradient(circle,#fffaf7,#f8e8ea);display:grid;place-items:center}
 .pic.bq svg{width:94%}
 .ev h3{margin:20px 0 0;font:500 34px/1.1 var(--serif);color:var(--ink)}
-.ev .time{margin-top:8px;font:400 14px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
+.ev .time{margin-top:8px;line-height:1.8;font:400 14px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
 .ev p{margin:12px auto 0;max-width:24em;color:var(--soft);font-size:18px}
 .ev .venue{margin-top:16px;padding-top:16px;border-top:1px solid rgba(194,164,109,.3)}
 .ev .venue b{display:block;font:500 21px var(--serif);color:var(--ink)}
@@ -228,6 +228,7 @@ body.opened #hero .txt>:nth-child(2){transition-delay:.2s}body.opened #hero .txt
 #close .names{font:400 clamp(58px,11vw,92px)/1 var(--script);color:var(--rose);margin-top:18px}
 #close .await{margin-top:28px;font:400 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--sage)}
 #close .fam{margin-top:8px;font:500 clamp(22px,4vw,28px) var(--serif);color:var(--ink)}
+#close .fam2{margin-top:6px;font:400 clamp(19px,3.4vw,23px) var(--serif);color:var(--ink)}
 #close footer{margin-top:60px;font:italic 400 15px var(--serif);color:var(--soft)}
 .music{position:fixed;right:16px;bottom:16px;z-index:45;width:48px;height:48px;border-radius:50%;border:1px solid rgba(194,164,109,.6);background:rgba(255,250,245,.92);color:var(--rose);display:none;place-items:center;cursor:pointer;font-size:20px}
 </style>
@@ -236,7 +237,10 @@ body.opened #hero .txt>:nth-child(2){transition-delay:.2s}body.opened #hero .txt
   <div class="big rv">Your presence will make our celebrations complete.</div>
   <div class="names rv d2">Akshay &amp; Drashti</div>
   <div class="await rv">With love and warm regards</div>
-  <div class="fam rv d1">Lalit &amp; Shilpa Jogani and family</div>
+  <div class="fam rv d1">Lalit &amp; Shilpa Jogani</div>
+  <div class="fam2 rv d1">Yash Jogani</div>
+  <div class="fam2 rv d1">Aashni &amp; Harshit Shah</div>
+  <div class="fam2 rv d1">Aanshi &amp; Preyanshi Shah</div>
   <footer>Made with love for our people</footer>
 </section>
 <button class="music" id="music" type="button" aria-label="Play or pause music">&#9835;</button>
@@ -299,7 +303,7 @@ const DAYS = [
     {t: 'Maala', time: '10:00 AM onwards', v: 'bad', img: 'mameru.webp', s: '20270222T043000Z', e: '20270222T073000Z', d: 'A morning of garlands, rituals and family coming together.'},
     {t: 'Dahyu', time: '1:00 PM onwards', v: 'bad', img: 'dahyu.webp', s: '20270222T073000Z', e: '20270222T093000Z', d: 'An afternoon where we honour our sister and brother-in-law with gifts and blessings, followed by lunch together.'}]},
   {dn: 'Tuesday', dd: '23 February 2027', items: [
-    {t: 'Wedding', time: 'Muhurat 12:39 PM', v: 'man', img: 'mandap.webp', s: '20270223T070900Z', e: '20270223T100900Z', d: 'Akshay and Drashti take their pheras and begin their life together. Do come and shower them with your blessings.'}]}
+    {t: 'Wedding', time: 'Baarat Swagat 10:30 AM<br>Hastha Melaap 12:39 PM', v: 'man', img: 'mandap.webp', s: '20270223T050000Z', e: '20270223T100900Z', d: 'Akshay and Drashti take their pheras and begin their life together. Do come and shower them with your blessings.'}]}
 ];
 const cal = ev => 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(ev.t + ' \u00b7 Akshay & Drashti') + '&dates=' + ev.s + '/' + ev.e + '&details=' + encodeURIComponent('Akshay & Drashti\u2019s wedding celebrations') + '&location=' + encodeURIComponent(ADDR[ev.v].a);
 document.getElementById('evlist').innerHTML = DAYS.map(g =>
