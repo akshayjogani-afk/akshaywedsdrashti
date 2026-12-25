@@ -161,6 +161,7 @@ body.opened #hero .txt>:nth-child(2){transition-delay:.2s}body.opened #hero .txt
 .pic.bq{background:radial-gradient(circle,#fffaf7,#f8e8ea);display:grid;place-items:center}
 .pic.bq svg{width:94%}
 .ev h3{margin:20px 0 0;font:500 34px/1.1 var(--serif);color:var(--ink)}
+.ev .nishra{margin:16px auto 0;font:500 19px/1.4 var(--serif);color:var(--ink)}.ev .nishra span{display:block;font:italic 400 18px var(--serif);color:var(--soft)}.ev .nishra i{display:block;margin-top:10px;font:400 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--sage)}
 .ev .time{margin-top:8px;line-height:1.8;font:400 14px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
 .ev p{margin:12px auto 0;max-width:24em;color:var(--soft);font-size:18px}
 .ev .venue{margin-top:16px;padding-top:16px;border-top:1px solid rgba(194,164,109,.3)}
@@ -301,7 +302,7 @@ const ADDR = {
 };
 const DAYS = [
   {dn: 'Sunday', dd: '21 February 2027', items: [
-    {t: 'Vachna', time: '9:30 AM onwards<br>Lunch 12:30 PM', v: 'ram', img: 'kalash.webp', cls: 'kal', s: '20270221T040000Z', e: '20270221T083000Z', d: 'We begin with a discourse by our Guru on the ideals of married life, and how living by them leads us, step by step, towards moksha, followed by lunch together.'}]},
+    {t: 'Vachna', time: '9:30 AM onwards<br>Lunch 12:30 PM', v: 'ram', img: 'kalash.webp', cls: 'kal', nishra: [['P.P. Acharya Shri', ['Kirtiyashsurishwarji M.S.', 'Nirmaldarshansurishwarji M.S.']], ['P.P. Muni Shri', ['Soumyadarshanvijayji M.S.']], ['P.P. Sadhvi Shri', ['Prashmitashriji M.S.', 'Vishuddhapragyashriji M.S.']]], s: '20270221T040000Z', e: '20270221T083000Z', d: 'We begin with a discourse by our Guru on the ideals of married life, and how living by them leads us, step by step, towards moksha, followed by lunch together.'}]},
   {dn: 'Monday', dd: '22 February 2027', items: [
     {t: 'Maala', time: '10:00 AM onwards', v: 'bad', img: 'mameru.webp', s: '20270222T043000Z', e: '20270222T073000Z', d: 'A morning of garlands, rituals and family coming together.'},
     {t: 'Dahyu', time: '1:00 PM onwards', v: 'bad', img: 'dahyu.webp', s: '20270222T073000Z', e: '20270222T093000Z', d: 'An afternoon where we honour our sister and brother-in-law with gifts and blessings, followed by lunch together.'}]},
@@ -313,7 +314,7 @@ document.getElementById('evlist').innerHTML = DAYS.map(g =>
   `<div class="day rv"><div class="dn">${g.dn}</div><div class="dd">${g.dd}</div></div><div class="evs${g.items.length === 1 ? ' one' : ''}">` +
   g.items.map(ev => `<article class="ev rv">
     ${ev.bq ? `<div class="pic bq"><svg data-fl="${ev.bq === 1 ? 'bouquet' : ev.bq}" viewBox="${ev.bq === 'honour' ? '18 80 166 106' : '0 0 200 200'}" aria-hidden="true"></svg></div>` : `<div class="pic${ev.cls ? ' ' + ev.cls : ''}"><img src="img/${ev.img}" alt="Illustration for ${ev.t}" loading="lazy"></div>`}
-    <h3>${ev.t}</h3><div class="time">${ev.time}</div><p>${ev.d}</p>
+    <h3>${ev.t}</h3><div class="time">${ev.time}</div>${ev.nishra ? `<div class="nishra"><span>Shubh Nishra</span>${ev.nishra.map(([g, ns]) => `<i>${g}</i>${ns.map(n => `<div>${n}</div>`).join('')}`).join('')}</div>` : ''}<p>${ev.d}</p>
     <div class="venue"><b>${ADDR[ev.v].n}</b><address>${ADDR[ev.v].a}</address></div>
     <div class="btns"><a class="btn fill" href="${ADDR[ev.v].m}" target="_blank" rel="noopener">Directions</a><a class="btn" href="${cal(ev)}" target="_blank" rel="noopener">Add to calendar</a></div>
   </article>`).join('') + '</div>'
